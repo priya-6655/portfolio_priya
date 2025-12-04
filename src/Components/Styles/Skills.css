@@ -1,0 +1,38 @@
+.skills-section {
+    text-align: center;
+    padding: 50px 20px;
+    color: #66b2ff;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.skills-box {
+    background: #1f2040;
+    padding: 20px 30px;
+    border-radius: 20px;
+    min-width: 350px;
+}
+
+.skills-box:hover {
+    background-color: transparent;
+    border: 2px solid #c2d3ff
+}
+
+.skills-box h3 {
+    margin-bottom: 20px;
+    color: #66b2ff;
+}
+
+.skill-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #c2d3ff;
+    flex-direction: row;
+}

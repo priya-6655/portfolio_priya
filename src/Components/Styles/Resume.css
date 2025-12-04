@@ -1,0 +1,50 @@
+.resume {
+    padding: 100px 50px;
+    background: #0f0f0f;
+}
+
+.resume-grid {
+    display: grid;
+    grid-template-columns: 6fr 1fr;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.resume-left {
+    flex: 1;
+}
+
+
+.resume-right {
+    flex: 1;
+    margin-left: auto;
+    text-align: left;
+    color: #00d4ff;
+}
+
+.resume-right ul li {
+    margin-bottom: 18px;
+}
+
+
+.resume-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.resume-item h4 {
+    color: #00d4ff;
+}
+
+.resume-item span {
+    display: block;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.resume-item p {
+    color: #fff;
+}

@@ -1,13 +1,31 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
 import reportWebVitals from './reportWebVitals';
+import '@fontsource/outfit'
+import '@fontsource/roboto'
+
+import './index.css'
+import Hero from './Components/Hero';
+import About from './Components/About';
+import Navbar from './Components/Navbar';
+import Services from './Components/Service';
+import Skills from './Components/Skills';
+import Resume from './Components/Resume';
+import Portfolio from './Components/Portfolio';
+import Contact from './Components/Contact';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <Hero />
+    <About />
+    <Skills />
+    <Services />
+    <Portfolio />
+    <Resume />
+    <Contact />
+    <Navbar />
   </React.StrictMode>
 );
 

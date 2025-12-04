@@ -1,0 +1,96 @@
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    background: linear-gradient(to bottom, #0d0f1a, #111428);
+    padding: 6rem 3rem;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text span {
+    color: #f5c518;
+}
+
+.hero-text h3 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    color: #ccc;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #aaa;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    border: 2px solid #f5c518;
+    color: #f5c518;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: #f5c518;
+    color: #000;
+}
+
+.hero-img img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #f5c518;
+    box-shadow: 0 0 40px rgba(245, 197, 24, 0.4);
+}
+
+.hero-socials {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-socials a {
+    color: #938f20;
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+
+.hero-socials a:hover {
+    color: #ef0909;
+    /* LinkedIn blue for hover */
+}
+
+.hero-socials a:first-child:hover {
+    color: #0bafd4;
+    /* GitHub black */
+}

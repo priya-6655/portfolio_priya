@@ -1,0 +1,11 @@
+/* src/components/Footer.css */
+.footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    color: #aaa;
+}
+
+.footer p {
+    margin: 0;
+}
